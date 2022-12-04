@@ -1,4 +1,7 @@
-Welcome to the dark arts wiki! Here we cover everything you need to get started on your Magick-Making journey.
+Welcome to the dark arts wiki! 
+Here we cover everything you need to get started
+This is the place for you to get involved in your 
+## Magick-Making journey.
 
 I, at the moment, eventually we, will be here to support you technically and throughout your vision, to translate this mystical concept of your INTENTION into a system and provide you a set of tools to invoke Synesthesia naturally to coerce conscious thought and Ultimately - Memory!
 
@@ -11,17 +14,21 @@ Science and Feng Shui overlap here.
 ### Feng shui, 
 sometimes called Chinese geomancy, is an [ancient Chinese](https://en.wikipedia.org/wiki/Ancient_China) traditional practice which claims to use energy forces to harmonize individuals with their surrounding environment. The term feng shui means, literally, "wind-water" (i.e., fluid). From ancient times, landscapes and bodies of water were thought to direct the flow of the universal [Qi](https://en.wikipedia.org/wiki/Qi) – “cosmic current” or energy – through places and structures. Because Qi has the same patterns as wind and water, a specialist who understands them can affect these flows to improve wealth, happiness, long life, and family; on the other hand, the wrong flow of Qi brings bad results. More broadly, feng shui includes astronomical, astrological, architectural, cosmological, geographical, and topographical dimensions. from Wikipedia.
 
-I correct this later, but your last band experience only stacked memories using 2 of the 4 elements. So the lightning storms in your brain only fired half of the spaces to log that experience. That said, the entry of VR/ AR/ XR all provide these additional facets of the experience. There could be a whole scene going on in front of you and you could just turn around and look at the trees. Choice gives you something from the energy space of feng shui.
+### Tech
+I will correct this later, but your last band experience only stacked memories using 2 of the 4 elements. So the lightning storms in your brain only fired half of the spaces to log that experience. That said, the entry of VR/ AR/ XR all provide these additional facets of the experience. There could be a whole scene going on in front of you and you could just turn around and look at the trees. Choice gives you something from the energy space of feng shui.
 
+### Film
 Film is the defacto, but this will change into interactive spaces with models and animations(Frank said this in 2020).
 Film provides like a band someone less but a more vivid experience, but they decide where to look here, feel this now, Laugh, Cry, 1, 2, 3, Sex. Gasp. Happily ever after the end. It is a very linear - same every time experience. Augmented reality gives you more.
 
 Off the bat, I didn't like the initial headsets, I have used all the versions of Occulus and cheap Samsung models since their inception and the blocky Nintendo-style visuals always sort of made me Nauseous. All that said. My dream is to provide you with the theory and the tooling and techniques to augment a space with Sensors, and actuators(IoT) to create an environment that knows that you are there. That can know your heartbeat from the vibrations in your neck in complete darkness and adjust to provide a more fitting experience whatever that might be. To create a space where adults can once again PLAY. play is that choice concept from above. Interaction is the remaining element of Feng Shui.
 
+## MY BIG QUESTION
 I, for over 2 Decades have been exploring this world of ART, SCIENCE and TECH, and finally, the technology is at a point where I might realize an answer to my question. 
 
 In my early days, still wet behind the ears, I met a man, Momo who came to stay with me for a while back in East London. We connected on festivals' music and the song about Lucy in the Sky with diamonds. He told me crazy things about memory, panspermia, and our world. But what he told me about the LOVE PARADE kicked off this question I am about to share with you. But first some context.
 
+### Enter Momo
 So, momo was a revolutionary. He was there when the Berlin wall came down, and here I was in a small town in South Africa. He goes on to describe this festival, which I heard whispers about when I was a child. The LOVE PARADE ......... over 2 million people!
 
 Just imagine that for a moment. and for a side now here is a swarming autonomous flock of ![Starlings](http://www.telegraph.co.uk/content/dam/gardening/2017/03/24/TELEMMGLPICT000124182285_trans_NvBQzQNjv4BqK3Ytq28vYzV8vgytz3tt20cdhPuOVqLHI0GKTHeusDU.jpeg?imwidth=480)
